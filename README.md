@@ -56,3 +56,7 @@ The CLI checks explicitly tagged, single-line claims and local UTF-8 sources und
 Verify exits with `0` for no findings, `1` for findings, and `2` for unreadable or malformed inputs. Capture writes a proposed ledger to standard output.
 
 Run the tests with `python -m unittest discover -s tests`.
+
+## Related checks
+
+- [Figure Crosscheck](https://github.com/jsksjosk199-lang/figure-crosscheck) — Check marked counts and percentages against exact CSV rows.
