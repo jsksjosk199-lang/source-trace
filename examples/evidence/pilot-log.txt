@@ -1,0 +1,3 @@
+Synthetic warehouse log for an example launch.
+Pilot order P-17: 18 units shipped on 6 May.
+Three demo units stayed in inventory.

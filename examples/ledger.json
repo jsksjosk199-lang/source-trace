@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "claims": {
+    "pilot-total": {
+      "claim": "The pilot shipped 18 units.",
+      "evidence": [
+        {
+          "path": "evidence/pilot-log.txt",
+          "start": 2,
+          "end": 3,
+          "quote": "Pilot order P-17: 18 units shipped on 6 May.\nThree demo units stayed in inventory.",
+          "sha256": "5113daec7892682e53b7dc9d39697c72d1f5ddf40388fd4cde4d3c7021606847"
+        }
+      ]
+    }
+  }
+}
